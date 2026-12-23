@@ -2,7 +2,7 @@
 
 ## Overview
 
-`add_nodedef.py` is an interactive tool that creates xCAT node definitions (`mkdef`) for compute, HM, GPU and other node types. It calculates IP addresses, checks for conflicts and shows a review table before changing anything.
+[xcat_node_add_def.py](https://github.com/OpenHPC-AI/xCAT-docker-container-rocky9.6/blob/main/nodeadd_def/xcat_node_add_def.py) is an interactive tool that creates xCAT node definitions (`mkdef`) for compute, HM, GPU and other node types. It calculates IP addresses, checks for conflicts and shows a review table before changing anything.
 
 It only creates definitions. It does not run follow-up steps such as `makehosts`, `makedhcp` or `nodeset`.
 
@@ -26,9 +26,9 @@ It only creates definitions. It does not run follow-up steps such as `makehosts`
 
 ```bash
 source /etc/profile.d/xcat.sh
-python3 add_nodedef.py --dry-run    # print the mkdef commands, define nothing
-python3 add_nodedef.py              # define nodes
-python3 add_nodedef.py --no-color   # plain output
+python3 xcat_node_add_def.py --dry-run    # print the mkdef commands, define nothing
+python3 xcat_node_add_def.py              # define nodes
+python3 xcat_node_add_def.py --no-color   # plain output
 ```
 
 | Menu option | Action |
